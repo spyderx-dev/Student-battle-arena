@@ -32,7 +32,7 @@ jobs:
       - name: Extract project ZIP
         run: |
           mkdir source
-          ZIP_FILE=$(find . -maxdepth 1 -name '*.zip' | head -1)
+          ZIP_FILE="./student-battle-arena-firebase-v2.zip"
           test -n "$ZIP_FILE"
           unzip -q "$ZIP_FILE" -d source
           PROJECT_DIR=$(dirname "$(find source -name settings.gradle.kts -type f | head -1)")
